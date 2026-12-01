@@ -1,0 +1,12 @@
+{
+  "name": "access-desk-live-game",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-11-30",
+  "d1_databases": [
+    {
+      "binding": "GAME_DB",
+      "database_name": "access-desk-live-game",
+      "database_id": "8a8e6b87-fc87-4923-8af3-66110ee7328f"
+    }
+  ]
+}

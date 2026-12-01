@@ -1,0 +1,243 @@
+    :root {
+      --paper: #f3efe5;
+      --ink: #202b25;
+      --muted: #68736a;
+      --line: #d5cebf;
+      --forest: #1d382d;
+      --forest2: #294b3b;
+      --lime: #c8d78b;
+      --gold: #d8ad62;
+      --red: #a84d43;
+      --green: #426c50;
+      --greenbg: #e4ebdc;
+      --amber: #9a6b2f;
+      --amberbg: #f3ead6;
+      --shadow: 0 18px 50px #26372b18;
+    }
+
+    * { box-sizing: border-box }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.55 "DM Sans", sans-serif;
+      min-height: 100vh
+    }
+
+    button, input { font: inherit }
+    button { cursor: pointer }
+
+    #app {
+      width: min(100% - 36px, 960px);
+      margin: 0 auto;
+      padding: 30px 0 54px
+    }
+
+    .masthead {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 15px;
+      margin-bottom: 30px
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font: 500 12px "DM Mono", monospace;
+      letter-spacing: .13em;
+      text-transform: uppercase
+    }
+
+    .seal {
+      width: 34px;
+      height: 34px;
+      border: 1px solid var(--forest);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--forest);
+      font: 700 16px "Playfair Display", serif
+    }
+
+    .mono {
+      font: 11px "DM Mono", monospace;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted)
+    }
+
+    h1 {
+      font: 600 clamp(2.2rem, 6vw, 3.6rem)/1 "Playfair Display", serif;
+      letter-spacing: -.04em;
+      margin: 0 0 8px;
+      color: var(--forest)
+    }
+
+    h2 {
+      font: 600 1.5rem "Playfair Display", serif;
+      color: var(--forest);
+      margin: 36px 0 12px
+    }
+
+    .primary, .danger {
+      border: 0;
+      border-radius: 3px;
+      padding: 12px 20px;
+      font-weight: 700;
+      color: #f8f5eb;
+      transition: .18s
+    }
+
+    .primary { background: var(--forest) }
+    .primary:hover { background: var(--forest2) }
+    .danger { background: var(--red) }
+    .danger.armed { background: #7d2f27; box-shadow: 0 0 0 3px #a84d4340 }
+
+    .login {
+      max-width: 380px;
+      background: #fbf9f3;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      box-shadow: var(--shadow);
+      padding: 24px;
+      margin-top: 20px
+    }
+
+    .login input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      margin: 8px 0 12px;
+      background: #fff
+    }
+
+    .error { color: var(--red); font-size: .9rem; min-height: 1.4em; margin: 10px 0 0 }
+
+    .guest-link { overflow-wrap: anywhere; margin: 18px 0 0 }
+    .guest-link .mono { margin-right: 8px }
+    .guest-link a { color: var(--forest); text-decoration-thickness: 1px }
+    .guest-link button { margin: 0 8px; border: 1px solid var(--line); background: #fbf9f3; color: var(--forest); border-radius: 3px; padding: 5px 9px }
+    .guest-link :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px }
+    #copyStatus { font-size: .85rem; color: var(--green) }
+
+    .bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 24px 0 8px
+    }
+
+    .stat {
+      background: #fbf9f3;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      padding: 14px 16px
+    }
+
+    .stat b {
+      display: block;
+      font: 600 1.8rem "Playfair Display", serif;
+      color: var(--forest);
+      line-height: 1.1
+    }
+
+    .podium {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      align-items: end;
+      gap: 12px;
+      margin-top: 10px
+    }
+
+    .step {
+      text-align: center
+    }
+
+    .step .who {
+      font: 600 1.15rem "Playfair Display", serif;
+      color: var(--forest);
+      overflow-wrap: anywhere
+    }
+
+    .step .pts { font: 500 13px "DM Mono", monospace; color: var(--muted); margin-bottom: 8px }
+
+    .block {
+      background: var(--forest);
+      color: var(--lime);
+      border-radius: 5px 5px 0 0;
+      display: grid;
+      place-items: center;
+      font: 700 2.4rem "Playfair Display", serif;
+      box-shadow: var(--shadow)
+    }
+
+    .p1 .block { height: 170px; background: var(--forest); color: var(--gold) }
+    .p2 .block { height: 125px; background: var(--forest2) }
+    .p3 .block { height: 95px; background: #3a5c4b }
+    .step.empty .block { opacity: .25 }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fbf9f3;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      overflow: hidden
+    }
+
+    th {
+      text-align: left;
+      font: 500 10px "DM Mono", monospace;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line)
+    }
+
+    td { padding: 11px 14px; border-bottom: 1px solid var(--line); font-size: .95rem }
+    tr:last-child td { border-bottom: 0 }
+    td.num, th.num { text-align: right; font-family: "DM Mono", monospace }
+    td.rank { font: 600 1rem "Playfair Display", serif; color: var(--forest); width: 60px }
+    td.name { overflow-wrap: anywhere }
+
+    .prog {
+      height: 5px;
+      background: #ddd6c9;
+      border-radius: 9px;
+      overflow: hidden;
+      min-width: 80px
+    }
+
+    .prog i { display: block; height: 100%; background: var(--green) }
+
+    .tag {
+      font: 10px "DM Mono", monospace;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 3px 7px;
+      border-radius: 2px
+    }
+
+    .tag.done { background: var(--greenbg); color: var(--green) }
+    .tag.play { background: var(--amberbg); color: var(--amber) }
+    .empty-msg { color: var(--muted); padding: 22px; text-align: center }
+
+    @media(max-width:640px) {
+      .stats { grid-template-columns: 1fr 1fr }
+      .hide-sm { display: none }
+      td, th { padding: 10px 8px }
+    }
