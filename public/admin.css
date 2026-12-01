@@ -236,7 +236,14 @@
     .tag.play { background: var(--amberbg); color: var(--amber) }
     .empty-msg { color: var(--muted); padding: 22px; text-align: center }
 
+    .masthead { flex-wrap: wrap; gap: 12px }
+    .language-switch { display: flex; gap: 4px; margin-left: auto }
+    .language-switch button { min-width: 38px; min-height: 34px; border: 1px solid var(--muted); border-radius: 3px; background: transparent; color: var(--forest); font: 600 11px "DM Mono", monospace; cursor: pointer }
+    .language-switch button[aria-pressed="true"] { background: var(--forest); color: #fff }
+    .language-switch button:focus-visible { outline: 3px solid var(--green); outline-offset: 2px }
+
     @media(max-width:640px) {
+      table { display: block; max-width: 100%; overflow-x: auto }
       .stats { grid-template-columns: 1fr 1fr }
       .hide-sm { display: none }
       td, th { padding: 10px 8px }

@@ -814,3 +814,9 @@
       color: var(--forest);
       margin: 6px 0 0
     }
+
+    .masthead { flex-wrap: wrap; gap: 12px }
+    .language-switch { display: flex; gap: 4px; margin-left: auto }
+    .language-switch button { min-width: 38px; min-height: 34px; border: 1px solid var(--muted); border-radius: 3px; background: transparent; color: var(--forest); font: 600 11px "DM Mono", monospace; cursor: pointer }
+    .language-switch button[aria-pressed="true"] { background: var(--forest); color: #fff }
+    .language-switch button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px }

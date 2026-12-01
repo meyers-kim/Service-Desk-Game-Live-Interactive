@@ -2,6 +2,8 @@
 
 Standalone mobile game with a Cloudflare Pages Function, a dedicated D1 database, and a password-protected live results panel. The public deployment uses Direct Upload and is not connected to a Git provider.
 
+Guests and organisers can select English, French, or German. The selection is remembered in the browser. All 15 requests, explanations, game controls, results, and admin labels are translated; the language choice does not change the answer key or the question timer.
+
 ## Develop and verify
 
 Use Node 24.19.0 and pnpm 11.25.0. Run `pnpm install --frozen-lockfile`, `pnpm typecheck`, `pnpm test`, and `pnpm build`.

@@ -255,7 +255,7 @@ export default {
       return error(404, "Unknown action.");
     }
     if (request.method !== "GET" && request.method !== "HEAD") return error(405, "Method not allowed.");
-    if (!["/", "/index.html", "/game.css", "/game.js", "/admin", "/admin.html", "/admin.css", "/admin.js"].includes(path)) return error(404, "Not found.");
+    if (!["/", "/index.html", "/game.css", "/game.js", "/i18n.js", "/admin", "/admin.html", "/admin.css", "/admin.js"].includes(path)) return error(404, "Not found.");
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     for (const [key, value] of Object.entries(SECURITY_HEADERS)) headers.set(key, value);
